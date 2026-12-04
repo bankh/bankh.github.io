@@ -2,12 +2,14 @@
 title: "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench"
 collection: publications
 permalink: /publication/2027-Conference-AIAA-SciTech-GAIW-Aerospace
-excerpt: 'This paper presents the GenAI Workbench (GAIW), an agentic workbench whose multi-agent role decomposition (planner, generator, critic, runner) realizes reasoning, generation, and repair over engineering designs as independently invocable capability modes, evaluated on a capability-stratified aerospace task suite with executable simulator verification and dual-axis (LLM and simulator) cost reporting.'
+excerpt: 'This paper presents an agentic aerospace engineering design case study using the GenAI Workbench (GAIW) with a multi-agent planner, generator, critic, and runner workflow verified through RocketPy simulation.'
 date: 2027-01-11
 type: 'Conference'
 venue: 'AIAA SciTech Forum 2027'
 month: 'January'
 location: 'Orlando, FL'
+paperurl: 'https://arxiv.org/abs/2612.04639'
+github: 'https://github.com/bankh/AIAA_SciTech_2027_GAIW_RocketPy'
 authors: 'Bank, H. S., & Herber, D. R'
 citation: '@inproceedings{bank2027gaiwaerospace,
   title={Agentic Aerospace Engineering Design Case Study Using GenAI Workbench},
@@ -17,4 +19,4 @@ citation: '@inproceedings{bank2027gaiwaerospace,
 }'
 ---
 
-<!-- Accepted 24 August 2026 for presentation at the AIAA SciTech Forum 2027, Hyatt Regency Orlando, Orlando, FL, January 11-15, 2027. Control ID #4565353. Technical Paper, Session DGE-24 "Knowledge Curation and Metadata," January 15, 2027, 1:00-3:00 PM ET. Reviewed under Digital Engineering: AI/ML assisted design techniques and breakthrough - collaborative methods (joint DE). Final manuscript due 01 December 2026. -->
+<!-- Accepted at AIAA SciTech Forum 2027, Orlando, FL. -->
